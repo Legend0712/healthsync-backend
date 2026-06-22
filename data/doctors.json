@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Sarah Wilson",
+    "specialization": "Cardiology",
+    "experience": 12,
+    "availability": "Mon-Fri"
+  },
+  {
+    "id": 2,
+    "name": "Dr. Marcus Olu",
+    "specialization": "Cardiology",
+    "experience": 18,
+    "availability": "Mon-Sat"
+  },
+  {
+    "id": 3,
+    "name": "Dr. Helena Brandt",
+    "specialization": "Neurology",
+    "experience": 11,
+    "availability": "Tue-Sat"
+  },
+  {
+    "id": 4,
+    "name": "Dr. Victor Hsu",
+    "specialization": "Neurology",
+    "experience": 14,
+    "availability": "Mon-Fri"
+  },
+  {
+    "id": 5,
+    "name": "Dr. Daniel Kim",
+    "specialization": "Orthopedics",
+    "experience": 15,
+    "availability": "Mon-Fri"
+  },
+  {
+    "id": 6,
+    "name": "Dr. Omar Farouk",
+    "specialization": "Orthopedics",
+    "experience": 8,
+    "availability": "Wed-Sun"
+  },
+  {
+    "id": 7,
+    "name": "Dr. Sofia Reyes",
+    "specialization": "Dermatology",
+    "experience": 7,
+    "availability": "Mon-Fri"
+  },
+  {
+    "id": 8,
+    "name": "Dr. Greta Lindholm",
+    "specialization": "Dermatology",
+    "experience": 6,
+    "availability": "Tue-Sat"
+  },
+  {
+    "id": 9,
+    "name": "Dr. Priya Nadarajah",
+    "specialization": "Pediatrics",
+    "experience": 9,
+    "availability": "Mon-Sat"
+  },
+  {
+    "id": 10,
+    "name": "Dr. Amara Whitfield",
+    "specialization": "General Medicine",
+    "experience": 12,
+    "availability": "Mon-Fri"
+  }
+]

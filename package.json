@@ -1,0 +1,30 @@
+{
+  "name": "healthsync-backend",
+  "version": "1.0.0",
+  "description": "HealthSync API — RESTful backend for the HealthSync healthcare platform, handling doctor information and appointment bookings.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "healthsync",
+    "express",
+    "rest-api",
+    "healthcare",
+    "appointments"
+  ],
+  "author": "HealthSync Engineering",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
